@@ -17,8 +17,8 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.utils.keyboard import InlineKeyboardBuilder, ReplyKeyboardBuilder
 
 # ================= 1. НАСТРОЙКИ =================
-BOT_TOKEN = "8768044937:AAGqeqROGvbz5geeaH3U2j51LNUwvqmVBow"  # Твой новый токен от @BotFather
-ADMIN_ID = 6355099489                  # ⚠️ Замени на свой реальный ID (узнай в боте @userinfobot)
+BOT_TOKEN = ""
+ADMIN_ID =               
 
 logging.basicConfig(level=logging.INFO)
 
